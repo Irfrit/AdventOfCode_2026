@@ -1,4 +1,4 @@
-# Advent of Code 2026 (C++20)
+# Advent of Code 2026 
 
 A C++20 CMake project template for Advent of Code with one executable per day, shared helpers, CTest, and GitHub Actions CI.
 
